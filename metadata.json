@@ -1,0 +1,7 @@
+{
+  "name": "SpendWise - Zero Friction Expense Tracker",
+  "description": "A fast, privacy-focused, offline-first expense tracker designed for students and freelancers. Add expenses in seconds with smart insights and visual budgeting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
